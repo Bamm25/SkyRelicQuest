@@ -142,12 +142,12 @@ namespace SkyRelicQuest
             if (Mathf.Abs(_displayedScore - _targetScore) > 0.5f)
             {
                 _displayedScore = Mathf.MoveTowards(_displayedScore, _targetScore, Time.unscaledDeltaTime * 360f);
-                if (scoreText != null) scoreText.text = $"SCORE  {Mathf.RoundToInt(_displayedScore)}";
+                if (scoreText != null) scoreText.text = $"SKOR  {Mathf.RoundToInt(_displayedScore)}";
             }
             else if (scoreText != null && Mathf.Abs(_displayedScore - _targetScore) > 0.001f)
             {
                 _displayedScore = _targetScore;
-                scoreText.text = $"SCORE  {Mathf.RoundToInt(_displayedScore)}";
+                scoreText.text = $"SKOR  {Mathf.RoundToInt(_displayedScore)}";
             }
 
             if (relicFillBar != null && Mathf.Abs(_displayedRelicFill - _targetRelicFill) > 0.001f)
@@ -174,19 +174,19 @@ namespace SkyRelicQuest
 
             if (livesText != null)
             {
-                livesText.text = $"HP  {gm.CurrentLives} / {gm.MaxLives}";
+                livesText.text = $"NYAWA  {gm.CurrentLives} / {gm.MaxLives}";
                 livesText.color = gm.CurrentLives <= 1 ? Palette.UiDanger : Palette.UiTextLight;
             }
 
             if (relicsText != null)
             {
-                relicsText.text = $"RELICS  {gm.CollectedRelics} / {gm.TargetRelics}";
+                relicsText.text = $"RELIK  {gm.CollectedRelics} / {gm.TargetRelics}";
             }
 
             _targetScore = gm.Score;
             if (scoreText != null && Mathf.Approximately(_displayedScore, _targetScore))
             {
-                scoreText.text = $"SCORE  {gm.Score}";
+                scoreText.text = $"SKOR  {gm.Score}";
             }
 
             _targetRelicFill = gm.TargetRelics > 0 ? Mathf.Clamp01((float)gm.CollectedRelics / gm.TargetRelics) : 1f;
@@ -199,13 +199,13 @@ namespace SkyRelicQuest
             {
                 if (gm.IsPortalUnlocked)
                 {
-                    portalStatusText.text = "PORTAL: OPEN! ENTER GATE";
+                    portalStatusText.text = "PORTAL: TERBUKA! MASUKI GERBANG";
                     portalStatusText.color = Palette.PortalOpen;
                 }
                 else
                 {
                     int rem = Mathf.Max(0, gm.TargetRelics - gm.CollectedRelics);
-                    portalStatusText.text = $"PORTAL: LOCKED ({rem} RELIC LEFT)";
+                    portalStatusText.text = $"PORTAL: TERKUNCI ({rem} RELIK LAGI)";
                     portalStatusText.color = Palette.RelicGold;
                 }
             }
@@ -216,10 +216,10 @@ namespace SkyRelicQuest
             if (cameraModeText == null) return;
             cameraModeText.text = mode switch
             {
-                CameraViewMode.OrbitFollow => "CAM [C]: ORBIT (R-DRAG + SCROLL)",
-                CameraViewMode.AutoFollow => "CAM [C]: AUTO FOLLOW",
-                CameraViewMode.StaticOverview => "CAM [C]: STATIC OVERVIEW",
-                _ => "CAM [C]"
+                CameraViewMode.OrbitFollow => "KAMERA [C]: ORBIT (KLIK KANAN + GULIR)",
+                CameraViewMode.AutoFollow => "KAMERA [C]: IKUTI OTOMATIS",
+                CameraViewMode.StaticOverview => "KAMERA [C]: TINJAUAN PULAU",
+                _ => "KAMERA [C]"
             };
         }
 
@@ -236,14 +236,14 @@ namespace SkyRelicQuest
 
             if (state == GameState.GameOver && gameOverStatsText != null)
             {
-                gameOverStatsText.text = $"Score: {gm.Score}   |   Relics: {gm.CollectedRelics}/{gm.TargetRelics}";
+                gameOverStatsText.text = $"Skor: {gm.Score}   |   Relik: {gm.CollectedRelics}/{gm.TargetRelics}";
             }
 
             if (state == GameState.Victory && victoryStatsText != null)
             {
                 int mins = Mathf.FloorToInt(gm.ElapsedTime / 60f);
                 int secs = Mathf.FloorToInt(gm.ElapsedTime % 60f);
-                victoryStatsText.text = $"Final Score: {gm.Score}   |   Level Time: {mins:00}:{secs:00}";
+                victoryStatsText.text = $"Skor Akhir: {gm.Score}   |   Waktu Level: {mins:00}:{secs:00}";
             }
         }
 

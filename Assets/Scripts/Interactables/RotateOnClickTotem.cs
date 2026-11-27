@@ -130,7 +130,7 @@ namespace SkyRelicQuest
 
             SimpleJuice.SpawnBurst(transform.position + Vector3.up * 1.3f, Palette.TotemActive, 20, 5.5f, 0.2f);
             AudioManager.Instance?.PlayPortalUnlock();
-            GameManager.Instance?.AddBonusScore(bonusPoints, $"Ancient Totem Aligned! +{bonusPoints}");
+            GameManager.Instance?.AddBonusScore(bonusPoints, $"Totem Kuno Selaras! +{bonusPoints}");
         }
 
         private bool IsPointerOverTotem(Vector2 screenPos)

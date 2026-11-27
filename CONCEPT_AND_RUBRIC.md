@@ -26,11 +26,11 @@ Dokumen ini merangkum konsep game 3D **Sky Relic Quest** serta pemetaan lengkap 
 |---|---|
 | **`W A S D`** / **Tombol Panah** | Menggerakkan karakter (relatif terhadap arah kamera) |
 | **`Space`** | Melompat (*Jump* + efek suara & partikel debu) |
-| **`C`** (atau tombol HUD `CAM [C]`) | Ganti 3 mode kamera: *Orbit Follow* → *Auto Follow* → *Static Overview* |
-| **Tahan Klik Kanan Mouse** (atau `Tab` lock) | Memutar sudut pandang kamera *Orbit Follow* |
+| **`C`** (atau tombol HUD `KAMERA [C]`) | Ganti 3 mode kamera: *Orbit* → *Ikuti Otomatis* → *Tinjauan Pulau* |
+| **Tahan Klik Kanan Mouse** (atau `Tab` lock) | Memutar sudut pandang kamera *Orbit* |
 | **Scroll Mouse** | Zoom in / zoom out kamera |
-| **Klik Kiri / Klik Kanan pada Totem 3D** | Memutar model **TotemPuzzle** (sumbu Y / sumbu X) untuk membuka bonus **+150 Score** & jembatan tambahan |
-| **`Esc`** (atau tombol `PAUSE [ESC]`) | Membuka menu Pause & Pengaturan Volume Audio |
+| **Klik Kiri / Klik Kanan pada Totem 3D** | Memutar model **TotemPuzzle** (sumbu Y / sumbu X) untuk membuka bonus **+150 Skor** & jembatan tambahan |
+| **`Esc`** (atau tombol `JEDA [ESC]`) | Membuka menu Jeda (*Pause*) & Pengaturan Volume Audio |
 
 ---
 
@@ -53,10 +53,10 @@ Dokumen ini merangkum konsep game 3D **Sky Relic Quest** serta pemetaan lengkap 
 ## 4. Panduan Demo Singkat untuk Asistensi Praktikum
 
 1. Buka project di Unity Editor, lalu buka scene **`Assets/Scenes/MainMenu.unity`** dan tekan **Play** (atau jalankan file build **`Builds/SkyRelicQuest/SkyRelicQuest.exe`**).
-2. Tunjukkan fitur **Main Menu**: diorama 3D berputar, musik BGM otomatis, buka **Controls & Story**, coba geser slider **Music/SFX** dan **Mute All**.
-3. Klik **Play Adventure** untuk masuk ke **`Level01` (Pulau Siang)**:
+2. Tunjukkan fitur **Menu Utama**: diorama 3D berputar, musik BGM otomatis, buka **Kontrol & Cerita**, coba geser slider **Musik/Suara** dan **Bisukan**.
+3. Klik **Mulai Petualangan** untuk masuk ke **`Level01` (Pulau Siang)**:
    - Tunjukkan gerak karakter (`WASD` + `Space`) dan **Animator** berjalan/melompat di jendela Inspector/Animator.
-   - Tekan **`C`** beberapa kali untuk mendemonstrasikan 3 mode kamera (*Orbit Follow* + drag kanan & scroll zoom, *Auto Follow*, *Static Overview*).
+   - Tekan **`C`** beberapa kali untuk mendemonstrasikan 3 mode kamera (*Orbit* + drag kanan & scroll zoom, *Ikuti Otomatis*, *Tinjauan Pulau*).
    - Dekati & **klik kiri/kanan** pada **TotemPuzzle** di pulau kedua untuk memutarnya hingga menyala hijau dan membuka jembatan bonus (+150 skor).
    - Tunjukkan **NPC ramah**, **Guardian Drone**, **Moving Platform (Path Obstacle)**, eksplorasi pulau sayap kiri/kanan, dan ambil seluruh target Relic (8 Relic di Level 01) hingga **Finish Portal** berubah menjadi biru cyan terbuka.
-4. Masuki portal menuju **`Level02` (Kepulauan Senja)** (tunjukkan perubahan lighting senja, BGM fade transition, rintangan `SweepingBarrier`, dan musuh `GuardianZigZag`), lalu lanjut ke **`Level03` (Benteng Langit Malam)** hingga muncul layar **Victory!** (atau sentuh musuh hingga HP habis untuk mendemonstrasikan **Game Over & Retry**).
+4. Masuki portal menuju **`Level02` (Kepulauan Senja)** (tunjukkan perubahan lighting senja, BGM fade transition, rintangan `SweepingBarrier`, dan musuh `GuardianZigZag`), lalu lanjut ke **`Level03` (Benteng Langit Malam)** hingga muncul layar **Menang! Misi Selesai** (atau sentuh musuh hingga nyawa habis untuk mendemonstrasikan layar **Permainan Berakhir & Coba Lagi**).

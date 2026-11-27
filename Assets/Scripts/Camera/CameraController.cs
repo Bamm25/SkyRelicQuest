@@ -164,10 +164,10 @@ namespace SkyRelicQuest
 
             string label = currentMode switch
             {
-                CameraViewMode.OrbitFollow => "Camera: Orbit Follow (Right-Drag + Scroll)",
-                CameraViewMode.AutoFollow => "Camera: Smooth Auto-Follow",
-                CameraViewMode.StaticOverview => "Camera: Static Island Overview",
-                _ => "Camera"
+                CameraViewMode.OrbitFollow => "Kamera: Orbit (Klik Kanan + Gulir)",
+                CameraViewMode.AutoFollow => "Kamera: Ikuti Otomatis",
+                CameraViewMode.StaticOverview => "Kamera: Tinjauan Pulau",
+                _ => "Kamera"
             };
             GameManager.Instance?.ShowBanner(label, Palette.UiTextLight);
         }

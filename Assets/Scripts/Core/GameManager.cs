@@ -76,7 +76,7 @@ namespace SkyRelicQuest
 
             if (!isMainMenuScene)
             {
-                ShowBanner($"{levelDisplayName}: Collect {targetRelics} Relics!", Palette.RelicGold);
+                ShowBanner($"{levelDisplayName}: Kumpulkan {targetRelics} Relik!", Palette.RelicGold);
             }
         }
 
@@ -102,11 +102,11 @@ namespace SkyRelicQuest
                 AudioManager.Instance?.PlayPortalUnlock();
                 OnPortalUnlocked?.Invoke();
                 OnHudChanged?.Invoke();
-                ShowBanner("PORTAL UNLOCKED! Reach the Finish Gate!", Palette.PortalOpen);
+                ShowBanner("PORTAL TERBUKA! Menuju Gerbang Akhir!", Palette.PortalOpen);
             }
             else
             {
-                ShowBanner($"Relic {CollectedRelics}/{targetRelics} (+{points})", Palette.RelicGold);
+                ShowBanner($"Relik {CollectedRelics}/{targetRelics} (+{points})", Palette.RelicGold);
             }
         }
 
@@ -136,7 +136,7 @@ namespace SkyRelicQuest
             }
             else
             {
-                ShowBanner($"Hit! -{scorePenalty} Score  ({CurrentLives} HP left)", Palette.UiDanger);
+                ShowBanner($"Terkena! -{scorePenalty} Skor  (Sisa {CurrentLives} Nyawa)", Palette.UiDanger);
             }
         }
 
@@ -146,7 +146,7 @@ namespace SkyRelicQuest
 
             if (!IsPortalUnlocked)
             {
-                ShowBanner($"Portal Locked! Collect {targetRelics - CollectedRelics} more Relic(s)", Palette.PortalLocked);
+                ShowBanner($"Portal Terkunci! Kumpulkan {targetRelics - CollectedRelics} Relik lagi", Palette.PortalLocked);
                 return;
             }
 
@@ -159,7 +159,7 @@ namespace SkyRelicQuest
             s_campaignScoreAtLevelStart = Score + 250;
             Score = s_campaignScoreAtLevelStart;
             OnHudChanged?.Invoke();
-            ShowBanner("LEVEL CLEAR! +250 Bonus", Palette.UiSuccess);
+            ShowBanner("LEVEL SELESAI! Bonus +250", Palette.UiSuccess);
             LoadSceneWithFade(nextBuildIndex);
         }
 
